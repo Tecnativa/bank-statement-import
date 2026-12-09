@@ -549,28 +549,3 @@ msgstr "Hafta"
 #: model:ir.model.fields.selection,name:account_statement_import_online.selection__online_bank_statement_provider__interval_type__weeks
 msgid "Week(s)"
 msgstr "Hafta"
-
-#~ msgid ""
-#~ "Failed to obtain statement data for period since {since} until {until}: "
-#~ "{exception}. See server logs for more details."
-#~ msgstr ""
-#~ "{since} tarihinden {until} tarihine kadar ki döneme ait ekstreler "
-#~ "alınamadı: {exception}. Daha fazla ayrıntı için sunucu günlüklerine bakın."
-
-#~ msgid "Names and dates for statements found: {}"
-#~ msgstr "Bulunan ekstrelerin Adları ve tarihleri: {}"
-
-#~ msgid "SMS Delivery error"
-#~ msgstr "SMS İletim Hatası"
-
-#~ msgid "Daily statements"
-#~ msgstr "Günlük ekstreler"
-
-#~ msgid "Monthly statements"
-#~ msgstr "Aylık ekstreler"
-
-#~ msgid "Statement Creation Mode"
-#~ msgstr "Ekstre Oluşturma Modu"
-
-#~ msgid "Weekly statements"
-#~ msgstr "Haftalık ekstreler"

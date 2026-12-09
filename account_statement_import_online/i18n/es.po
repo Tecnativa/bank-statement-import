@@ -548,36 +548,3 @@ msgstr ""
 #: model:ir.model.fields.selection,name:account_statement_import_online.selection__online_bank_statement_provider__interval_type__weeks
 msgid "Week(s)"
 msgstr "Semana(s)"
-
-#~ msgid ""
-#~ "Failed to obtain statement data for period since {since} until {until}: "
-#~ "{exception}. See server logs for more details."
-#~ msgstr ""
-#~ "Error al obtener los datos del extracto para el periodo desde {since} "
-#~ "hasta {until}: {exception}. Consulte los registros del servidor para "
-#~ "obtener más detalles."
-
-#~ msgid "Daily statements"
-#~ msgstr "Extractos Diariamente"
-
-#~ msgid "Monthly statements"
-#~ msgstr "Extractos mensuales"
-
-#~ msgid "Statement Creation Mode"
-#~ msgstr "Modo de Creación de Declaraciones"
-
-#~ msgid "Weekly statements"
-#~ msgstr "Extractos semanales"
-
-#~ msgid "Last Modified on"
-#~ msgstr "Última Modifiación el"
-
-#~ msgid "Main Attachment"
-#~ msgstr "Adjunto Principal"
-
-#, python-format
-#~ msgid "Names and dates for statements found: %(statements)s"
-#~ msgstr "Nombres y fechas de las declaraciones encontradas: %(statements)s"
-
-#~ msgid "Pull"
-#~ msgstr "Tirar"

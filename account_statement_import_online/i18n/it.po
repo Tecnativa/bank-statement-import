@@ -549,34 +549,3 @@ msgstr "Settimana"
 #: model:ir.model.fields.selection,name:account_statement_import_online.selection__online_bank_statement_provider__interval_type__weeks
 msgid "Week(s)"
 msgstr "Settimana(e)"
-
-#~ msgid ""
-#~ "Failed to obtain statement data for period since {since} until {until}: "
-#~ "{exception}. See server logs for more details."
-#~ msgstr ""
-#~ "Fallito il recupero della data estratto conto per il periodo da {since} a "
-#~ "{until}: {exception}. Vedere i log del server per dettagli."
-
-#~ msgid "Names and dates for statements found: {}"
-#~ msgstr "Nomi e date gli estratti conto trovati: {}"
-
-#~ msgid "SMS Delivery error"
-#~ msgstr "Errore consegna SMS"
-
-#~ msgid "Daily statements"
-#~ msgstr "Estratti conto giornalieri"
-
-#~ msgid "Monthly statements"
-#~ msgstr "Estratti conto mensili"
-
-#~ msgid "Statement Creation Mode"
-#~ msgstr "Modo creazione estratto conto"
-
-#~ msgid "Weekly statements"
-#~ msgstr "Estratti conto settimanali"
-
-#~ msgid "Last Modified on"
-#~ msgstr "Ultima modifica il"
-
-#~ msgid "Main Attachment"
-#~ msgstr "Allegato principale"
